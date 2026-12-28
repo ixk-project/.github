@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400"><title>IXK — Instruction Execution Kit</title><desc>Circuit banner</desc>
+<rect x="0" y="0" width="1600" height="400" fill="#0b0e15"/>
+<path d="M0 51H97L126 80H263" stroke="#567369" stroke-width="2" fill="none"/>
+<circle cx="263" cy="80" r="7" stroke="#83ab9b" fill="#0b0e15" stroke-width="2"/><path d="M0 85H89L118 114H206" stroke="#567369" stroke-width="2" fill="none"/>
+<circle cx="206" cy="114" r="7" stroke="#83ab9b" fill="#0b0e15" stroke-width="2"/><path d="M0 312H135" stroke="#567369" stroke-width="2" fill="none"/>
+<circle cx="135" cy="312" r="7" stroke="#83ab9b" fill="#0b0e15" stroke-width="2"/><path d="M0 345H202" stroke="#567369" stroke-width="2" fill="none"/>
+<circle cx="202" cy="345" r="7" stroke="#83ab9b" fill="#0b0e15" stroke-width="2"/><path d="M1600 80H1484" stroke="#567369" stroke-width="2" fill="none"/>
+<circle cx="1484" cy="80" r="7" stroke="#83ab9b" fill="#0b0e15" stroke-width="2"/><path d="M1600 282H1492L1434 340H1290" stroke="#567369" stroke-width="2" fill="none"/>
+<circle cx="1290" cy="340" r="7" stroke="#83ab9b" fill="#0b0e15" stroke-width="2"/><path d="M1600 245H1480L1422 303H1344" stroke="#567369" stroke-width="2" fill="none"/>
+<circle cx="1344" cy="303" r="7" stroke="#83ab9b" fill="#0b0e15" stroke-width="2"/><g id="symbol" transform="translate(350 68) scale(1)">
+<path fill="#7de4b3" d="M0 0H34V34H0Z M270 0H304V34H270Z M0 166H34V200H0Z M270 166H304V200H270Z M44 5H100L169.5 74.5L142.5 101.5L82 41H44Z M260 195H204L134.5 125.5L161.5 98.5L222 159H260Z M260 5H204L160 49L187 76L222 41H260Z M44 195H100L144 151L117 124L82 159H44Z"/>
+</g>
+<g id="wordmark" transform="translate(708 75) scale(1)">
+<path fill="#fbf6e8" d="M0 0H116V39H82V147H116V186H0V147H34V39H0Z M144 0H196L240 60L284 0H336V12L270 93L336 174V186H284L240 126L196 186H144V174L210 93L144 12Z M364 0H410V75H419L486 0H542V9L461 93L542 177V186H486L419 111H410V186H364Z"/>
+</g>
+<g id="subtitle" transform="translate(408 304) scale(1.25)">
+<g stroke-linecap="square" stroke-linejoin="bevel"><g transform="translate(0 0) scale(1)">
+<path d="M0 0H14M7 0V20M0 20H14" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(26 0) scale(1)">
+<path d="M0 20V0H1L13 20H14V0" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(52 0) scale(1)">
+<path d="M14 2L12 0H3L0 3V7L3 10H11L14 13V17L11 20H2L0 18" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(78 0) scale(1)">
+<path d="M0 0H14M7 0V20" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(104 0) scale(1)">
+<path d="M0 20V0H11L14 3V8L11 11H0M7 11L14 20" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(130 0) scale(1)">
+<path d="M0 0V17L3 20H11L14 17V0" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(156 0) scale(1)">
+<path d="M14 3L11 0H3L0 3V17L3 20H11L14 17" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(182 0) scale(1)">
+<path d="M0 0H14M7 0V20" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(208 0) scale(1)">
+<path d="M0 0H14M7 0V20M0 20H14" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(234 0) scale(1)">
+<path d="M3 0H11L14 3V17L11 20H3L0 17V3Z" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(260 0) scale(1)">
+<path d="M0 20V0H1L13 20H14V0" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(307 0) scale(1)">
+<path d="M14 0H0V20H14M0 10H11" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(333 0) scale(1)">
+<path d="M0 0L14 20M14 0L0 20" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(359 0) scale(1)">
+<path d="M14 0H0V20H14M0 10H11" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(385 0) scale(1)">
+<path d="M14 3L11 0H3L0 3V17L3 20H11L14 17" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(411 0) scale(1)">
+<path d="M0 0V17L3 20H11L14 17V0" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(437 0) scale(1)">
+<path d="M0 0H14M7 0V20" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(463 0) scale(1)">
+<path d="M0 0H14M7 0V20M0 20H14" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(489 0) scale(1)">
+<path d="M3 0H11L14 3V17L11 20H3L0 17V3Z" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(515 0) scale(1)">
+<path d="M0 20V0H1L13 20H14V0" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(562 0) scale(1)">
+<path d="M0 0V20M14 0L0 12M6 7L14 20" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(588 0) scale(1)">
+<path d="M0 0H14M7 0V20M0 20H14" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+<g transform="translate(614 0) scale(1)">
+<path d="M0 0H14M7 0V20" stroke="#c6ccc8" stroke-width="3.7" fill="none"/>
+</g>
+</g></g>
+
+</svg>
